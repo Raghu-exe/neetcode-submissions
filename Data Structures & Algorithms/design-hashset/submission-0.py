@@ -1,0 +1,26 @@
+class MyHashSet:
+    hashset = None
+
+    def __init__(self):
+        self.hashset = {}
+
+    def add(self, key: int) -> None:
+        self.hashset[key] = None
+
+    def remove(self, key: int) -> None:
+        if key in self.hashset.keys():
+            del self.hashset[key]
+
+
+    def contains(self, key: int) -> bool:
+        if key in self.hashset.keys():
+            return True
+        return False
+
+
+
+# Your MyHashSet object will be instantiated and called as such:
+# obj = MyHashSet()
+# obj.add(key)
+# obj.remove(key)
+# param_3 = obj.contains(key)
